@@ -33,6 +33,7 @@
       <outline text="cstnews.com" type="rss" xmlUrl="http://www.cstnews.com/bm/science-and-health-issues-common-sense-for-today/bm~feed.xml" htmlUrl="http://www.cstnews.com/bm/science-and-health-issues-common-sense-for-today/index.shtml" />
       <outline text="Deep Roots at Home" title="Deep Roots at Home" type="rss" 
             xmlUrl="https://deeprootsathome.com/feed/" htmlUrl="https://deeprootsathome.com/"/>
+      <outline text="activistpost" type="rss" xmlUrl="https://activistpost.com/feed/" htmlUrl="https://activistpost.com" />
       <outline text="hartgroup" type="rss" xmlUrl="https://www.hartgroup.org/feed/" htmlUrl="https://www.hartgroup.org" />
       <outline text="offguardian" type="rss" xmlUrl="https://off-guardian.org/feed/" htmlUrl="https://off-guardian.org" />
       <outline text="Kirsch" type="rss" xmlUrl="https://kirschsubstack.com/feed" htmlUrl="https://kirschsubstack.com" />
