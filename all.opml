@@ -26,7 +26,7 @@
             xmlUrl="https://cyberinsider.com/security/feed/" htmlUrl="https://cyberinsider.com/security"/>
       <outline text="modernity" type="rss" xmlUrl="https://modernity.news/category/science-technology/feed/" htmlUrl="https://modernity.news/category/science-technology" />
       <outline text="asianews" type="rss" xmlUrl="https://asianews.network/tag/defence-security/feed/" htmlUrl="https://asianews.network/tag/defence-security/" />
-      <outline text="more news" type="rss" xmlUrl="https://news.google.com/rss/search?q=cyberattack" htmlUrl="https://news.google.com" />
+      <outline text="more news" type="rss" xmlUrl="https://news.google.co.il/rss/search?q=cyberattack" htmlUrl="https://news.google.com" />
     </outline>
     <outline title="Health" text="Health and Propaganda">
       <outline text="nteb" type="rss" xmlUrl="https://www.nowtheendbegins.com/category/pandemics/feed/" htmlUrl="https://www.nowtheendbegins.com/category/pandemics/" />
