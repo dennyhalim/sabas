@@ -5,7 +5,7 @@
   </head>
   <body>
     <outline title="Indonesia" text="Bahasa Indonesia">
-      <outline text="berita" type="rss" xmlUrl="https://news.google.com/rss/search?hl=id&amp;gl=ID&amp;ceid=ID%3Aid&amp;q=serangan%20siber" htmlUrl="https://news.google.co.id" />
+      <outline text="berita" type="rss" xmlUrl="https://news.google.com/rss/search?hl=id&amp;gl=ID&amp;ceid=ID%3Aid&amp;q=serangan+siber" htmlUrl="https://news.google.co.id" />
     </outline>
     <outline title="Technology" text="Technology">
       <outline text="exploited" type="rss" xmlUrl="https://cve.now/feed?filter=kev" htmlUrl="https://cve.now/?filter=kev" />
@@ -42,6 +42,7 @@
             xmlUrl="https://www.americaoutloud.news/feed/" htmlUrl="https://www.americaoutloud.news"/>
       <outline text="Children Health Defense" type="rss" xmlUrl="https://childrenshealthdefense.org/feed/" htmlUrl="https://childrenshealthdefense.org/defender/" />
       <outline type="rss" text="lighthouse trails research" htmlUrl="https://www.lighthousetrailsresearch.com/blog/category/cultural-issues" xmlUrl="https://www.lighthousetrailsresearch.com/blog/category/cultural-issues/feed" />
+      <outline text="more news" type="rss" xmlUrl="https://news.google.co.il/rss/search?q=camera.org%20OR%20honestreporting.com%20OR%20memri.org%20OR%20adl.org" htmlUrl="https://news.google.co.il" />
     </outline>
     <outline text="endtimes" title="Biblical">
       <outline type="rss" text="Fan of Truth" htmlUrl="https://truelyfanatic.wordpress.com/" xmlUrl="https://truelyfanatic.wordpress.com/feed/" />
