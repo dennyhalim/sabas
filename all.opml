@@ -5,7 +5,7 @@
   </head>
   <body>
     <outline title="Indonesia" text="Bahasa Indonesia">
-      <outline text="berita" type="rss" xmlUrl="https://news.google.coid/rss/search?q=serangan+siber" htmlUrl="https://news.google.co.id" />
+      <outline text="berita" type="rss" xmlUrl="https://news.google.co.id/rss/search?q=serangan+siber" htmlUrl="https://news.google.co.id" />
     </outline>
     <outline title="Technology" text="Technology">
       <outline text="exploited" type="rss" xmlUrl="https://cve.now/feed?filter=kev" htmlUrl="https://cve.now/?filter=kev" />
