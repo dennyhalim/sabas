@@ -34,12 +34,12 @@
       <outline text="Deep Roots at Home" title="Deep Roots at Home" type="rss" 
             xmlUrl="https://deeprootsathome.com/feed/" htmlUrl="https://deeprootsathome.com/"/>
       <outline text="hartgroup" type="rss" xmlUrl="https://www.hartgroup.org/feed/" htmlUrl="https://www.hartgroup.org" />
-      <outline text="offguardian" type="rss" xmlUrl="https://off-guardian.org/feed/" htmlUrl="https://off-guardian.org" />
       <outline text="Kirsch" type="rss" xmlUrl="https://kirschsubstack.com/feed" htmlUrl="https://kirschsubstack.com" />
+      <outline text="offguardian" type="rss" xmlUrl="https://off-guardian.org/feed/" htmlUrl="https://off-guardian.org" />
       <outline text="thevaccinecourt" type="rss" xmlUrl="https://thevaccinecourt.substack.com/feed" htmlUrl="https://thevaccinecourt.substack.com" />
-      <outline text="Aaron Siri" type="rss" xmlUrl="https://aaronsiri.substack.com/feed" htmlUrl="https://aaronsiri.substack.com" />
       <outline text="America Out Loud News" title="America Out Loud News" type="rss" 
             xmlUrl="https://www.americaoutloud.news/feed/" htmlUrl="https://www.americaoutloud.news"/>
+      <outline text="Aaron Siri" type="rss" xmlUrl="https://aaronsiri.substack.com/feed" htmlUrl="https://aaronsiri.substack.com" />
       <outline text="Children Health Defense" type="rss" xmlUrl="https://childrenshealthdefense.org/feed/" htmlUrl="https://childrenshealthdefense.org/defender/" />
       <outline type="rss" text="lighthouse trails research" htmlUrl="https://www.lighthousetrailsresearch.com/blog/category/cultural-issues" xmlUrl="https://www.lighthousetrailsresearch.com/blog/category/cultural-issues/feed" />
       <outline text="mideast" type="rss" xmlUrl="https://news.google.com/rss/search?q=camera.org%20OR%20honestreporting.com%20OR%20memri.org%20OR%20adl.org" htmlUrl="https://news.google.co.il" />
